@@ -1,0 +1,308 @@
+{
+  "soal": {
+    "8WC1dhSxOFYHcl2WFgqN": {
+      "bahasa_indonesia": {
+        "Q11": {
+          "pertanyaan": "Sinonim dari kata 'indah' adalah?",
+          "opsi": ["Cantik", "Buruk", "Asing", "Kasar"],
+          "jawaban_benar": 0,
+          "pembahasan": "Indah bersinonim dengan cantik."
+        },
+        "Q12": {
+          "pertanyaan": "Antonim dari kata 'ramai' adalah?",
+          "opsi": ["Sepi", "Penuh", "Ramai sekali", "Ribut"],
+          "jawaban_benar": 0,
+          "pembahasan": "Lawan kata ramai adalah sepi."
+        },
+        "Q13": {
+          "pertanyaan": "Kata baku dari 'ijin' adalah?",
+          "opsi": ["Ijin", "Izin", "Izinn", "Izinan"],
+          "jawaban_benar": 1,
+          "pembahasan": "Bentuk baku yang benar adalah izin."
+        },
+        "Q14": {
+          "pertanyaan": "Tanda baca yang tepat untuk kalimat seru adalah?",
+          "opsi": ["!", ".", ",", "?"],
+          "jawaban_benar": 0,
+          "pembahasan": "Kalimat seru diakhiri tanda seru."
+        },
+        "Q15": {
+          "pertanyaan": "Kalimat yang merupakan kalimat ajakan adalah?",
+          "opsi": ["Dia sedang membaca buku.", "Ayo kita belajar bersama!", "Apakah kamu sudah makan?", "Saya suka membaca."],
+          "jawaban_benar": 1,
+          "pembahasan": "Kalimat ajakan biasanya menggunakan kata ayo atau mari."
+        },
+        "Q16": {
+          "pertanyaan": "Makna kata 'prioritas' adalah?",
+          "opsi": ["Dikesampingkan", "Diabaikan", "Diutamakan", "Disembunyikan"],
+          "jawaban_benar": 2,
+          "pembahasan": "Prioritas berarti sesuatu yang diutamakan."
+        },
+        "Q17": {
+          "pertanyaan": "Kata tidak baku dari 'praktis' adalah?",
+          "opsi": ["Praktik", "Prakteks", "Praktis", "Praktek"],
+          "jawaban_benar": 3,
+          "pembahasan": "'Praktek' adalah bentuk tidak baku."
+        },
+        "Q18": {
+          "pertanyaan": "Antonim dari kata 'mahal' adalah?",
+          "opsi": ["Murah", "Tinggi", "Berat", "Kecil"],
+          "jawaban_benar": 0,
+          "pembahasan": "Lawan kata mahal adalah murah."
+        },
+        "Q19": {
+          "pertanyaan": "Sinonim dari kata 'halus' adalah?",
+          "opsi": ["Kasar", "Lembut", "Kuat", "Besar"],
+          "jawaban_benar": 1,
+          "pembahasan": "Halus bersinonim dengan lembut."
+        },
+        "Q20": {
+          "pertanyaan": "Kata baku dari 'tehnik' adalah?",
+          "opsi": ["Teknik", "Tekhnik", "Tecnics", "Tenik"],
+          "jawaban_benar": 0,
+          "pembahasan": "Bentuk baku yang benar adalah teknik."
+        },
+        "Q21": {
+          "pertanyaan": "Sinonim dari kata 'marah' adalah?",
+          "opsi": ["Kesal", "Bahagia", "Tenang", "Ceria"],
+          "jawaban_benar": 0,
+          "pembahasan": "Marah bersinonim dengan kesal."
+        },
+        "Q22": {
+          "pertanyaan": "Antonim dari kata 'baru' adalah?",
+          "opsi": ["Segar", "Lama", "Tua", "Asli"],
+          "jawaban_benar": 1,
+          "pembahasan": "Lawan kata baru adalah lama."
+        },
+        "Q23": {
+          "pertanyaan": "Kata baku dari 'cendikiawan' adalah?",
+          "opsi": ["Cendekiawan", "Cendikiawan", "Cendikia", "Cedekiawan"],
+          "jawaban_benar": 0,
+          "pembahasan": "Bentuk baku yang benar adalah cendekiawan."
+        },
+        "Q24": {
+          "pertanyaan": "Tanda baca untuk memisahkan unsur dalam daftar adalah?",
+          "opsi": ["Titik", "Titik dua", "Koma", "Tanda tanya"],
+          "jawaban_benar": 2,
+          "pembahasan": "Koma digunakan untuk memisahkan unsur dalam daftar."
+        },
+        "Q25": {
+          "pertanyaan": "Kalimat yang menunjukkan saran adalah?",
+          "opsi": ["Saya pergi ke pasar.", "Sebaiknya kamu istirahat.", "Dia sedang tidur.", "Apa itu?"],
+          "jawaban_benar": 1,
+          "pembahasan": "Saran ditandai dengan kata sebaiknya."
+        },
+        "Q26": {
+          "pertanyaan": "Makna kata 'efektif' adalah?",
+          "opsi": ["Tidak berguna", "Berhasil guna", "Gagal total", "Sementara"],
+          "jawaban_benar": 1,
+          "pembahasan": "Efektif berarti berhasil guna."
+        },
+        "Q27": {
+          "pertanyaan": "Kata tidak baku dari 'risiko' adalah?",
+          "opsi": ["Resiko", "Riziko", "Risiko", "Resicko"],
+          "jawaban_benar": 0,
+          "pembahasan": "'Resiko' adalah bentuk tidak baku."
+        },
+        "Q28": {
+          "pertanyaan": "Antonim dari kata 'terang' adalah?",
+          "opsi": ["Gelap", "Bersih", "Cerah", "Panas"],
+          "jawaban_benar": 0,
+          "pembahasan": "Lawan kata terang adalah gelap."
+        },
+        "Q29": {
+          "pertanyaan": "Sinonim dari kata 'berani' adalah?",
+          "opsi": ["Takut", "Pemberani", "Gagah", "Lemah"],
+          "jawaban_benar": 2,
+          "pembahasan": "Berani bersinonim dengan gagah."
+        },
+        "Q30": {
+          "pertanyaan": "Kata baku dari 'kwalifikasi' adalah?",
+          "opsi": ["Kualifikasi", "Qualifikasi", "Kwalifikasi", "Kuwalifikasi"],
+          "jawaban_benar": 0,
+          "pembahasan": "Bentuk baku adalah kualifikasi."
+        },
+        "Q31": {
+          "pertanyaan": "Sinonim dari kata 'lapar' adalah?",
+          "opsi": ["Kenyang", "Haus", "Lelah", "Kelaparan"],
+          "jawaban_benar": 3,
+          "pembahasan": "Kelaparan merupakan sinonim dari lapar."
+        },
+        "Q32": {
+          "pertanyaan": "Antonim dari kata 'sulit' adalah?",
+          "opsi": ["Sulit sekali", "Mudah", "Keras", "Panjang"],
+          "jawaban_benar": 1,
+          "pembahasan": "Lawan kata sulit adalah mudah."
+        },
+        "Q33": {
+          "pertanyaan": "Kata baku dari 'sekertaris' adalah?",
+          "opsi": ["Sekertaris", "Sekretaris", "Sekretari", "Sekertari"],
+          "jawaban_benar": 1,
+          "pembahasan": "Bentuk baku adalah sekretaris."
+        },
+        "Q34": {
+          "pertanyaan": "Kalimat yang menggunakan majas personifikasi adalah?",
+          "opsi": ["Angin berbisik lembut.", "Dia berlari cepat.", "Aku lapar sekali.", "Kucing itu tidur."],
+          "jawaban_benar": 0,
+          "pembahasan": "Personifikasi memberi sifat manusia pada benda."
+        },
+        "Q35": {
+          "pertanyaan": "Makna kata 'konflik' adalah?",
+          "opsi": ["Kerjasama", "Pertentangan", "Pertemuan", "Kesepakatan"],
+          "jawaban_benar": 1,
+          "pembahasan": "Konflik adalah pertentangan."
+        },
+        "Q36": {
+          "pertanyaan": "Kata tidak baku dari 'analisis' adalah?",
+          "opsi": ["Analisa", "Analisis", "Analisas", "Analish"],
+          "jawaban_benar": 0,
+          "pembahasan": "Analisa merupakan bentuk tidak baku."
+        },
+        "Q37": {
+          "pertanyaan": "Antonim dari 'kasar' adalah?",
+          "opsi": ["Keras", "Halus", "Tinggi", "Mahal"],
+          "jawaban_benar": 1,
+          "pembahasan": "Lawan kata kasar adalah halus."
+        },
+        "Q38": {
+          "pertanyaan": "Sinonim dari kata 'muram' adalah?",
+          "opsi": ["Sedih", "Bahagia", "Riang", "Ceria"],
+          "jawaban_benar": 0,
+          "pembahasan": "Muram bersinonim dengan sedih."
+        },
+        "Q39": {
+          "pertanyaan": "Kata baku dari 'hape' adalah?",
+          "opsi": ["HP", "Hape", "Hepe", "Epe"],
+          "jawaban_benar": 0,
+          "pembahasan": "Bentuk baku adalah HP."
+        },
+        "Q40": {
+          "pertanyaan": "Kalimat yang termasuk kalimat larangan adalah?",
+          "opsi": ["Jangan berisik!", "Ayo pergi!", "Kamu harus belajar.", "Saya sangat senang."],
+          "jawaban_benar": 0,
+          "pembahasan": "Kalimat larangan ditandai kata jangan."
+        },
+        "Q41": {
+          "pertanyaan": "Makna kata 'motivasi' adalah?",
+          "opsi": ["Paksaan", "Dorongan", "Larangan", "Teguran"],
+          "jawaban_benar": 1,
+          "pembahasan": "Motivasi adalah dorongan."
+        },
+        "Q42": {
+          "pertanyaan": "Antonim dari kata 'dingin' adalah?",
+          "opsi": ["Beku", "Panas", "Sejuk", "Redup"],
+          "jawaban_benar": 1,
+          "pembahasan": "Lawan kata dingin adalah panas."
+        },
+        "Q43": {
+          "pertanyaan": "Sinonim dari kata 'gembira' adalah?",
+          "opsi": ["Sedih", "Bahagia", "Lelah", "Bosan"],
+          "jawaban_benar": 1,
+          "pembahasan": "Gembira bersinonim dengan bahagia."
+        },
+        "Q44": {
+          "pertanyaan": "Kata baku dari ' kreatifitas ' adalah?",
+          "opsi": ["Kreativitas", "Kreatifitas", "Kreatipitas", "Kreativas"],
+          "jawaban_benar": 0,
+          "pembahasan": "Bentuk baku adalah kreativitas."
+        },
+        "Q45": {
+          "pertanyaan": "Kalimat yang termasuk kalimat berita adalah?",
+          "opsi": ["Siapa namamu?", "Dia pergi ke pasar pagi ini.", "Ayo belajar!", "Jangan ribut!"],
+          "jawaban_benar": 1,
+          "pembahasan": "Kalimat berita memberikan informasi."
+        },
+        "Q46": {
+          "pertanyaan": "Makna kata 'fokus' adalah?",
+          "opsi": ["Konsentrasi", "Acak", "Lupa", "Sebentar"],
+          "jawaban_benar": 0,
+          "pembahasan": "Fokus berarti konsentrasi."
+        },
+        "Q47": {
+          "pertanyaan": "Kata tidak baku dari 'jadwal' adalah?",
+          "opsi": ["Jadual", "Jadwal", "Jaduwal", "Jadawal"],
+          "jawaban_benar": 0,
+          "pembahasan": "'Jadual' adalah bentuk tidak baku."
+        },
+        "Q48": {
+          "pertanyaan": "Antonim dari kata 'keras' adalah?",
+          "opsi": ["Lunak", "Kuat", "Tinggi", "Kasat"],
+          "jawaban_benar": 0,
+          "pembahasan": "Lawan kata keras adalah lunak."
+        },
+        "Q49": {
+          "pertanyaan": "Sinonim dari kata 'bijak' adalah?",
+          "opsi": ["Bodoh", "Arif", "Kasar", "Muda"],
+          "jawaban_benar": 1,
+          "pembahasan": "Bijak bersinonim dengan arif."
+        },
+        "Q50": {
+          "pertanyaan": "Kata baku dari 'mentri' adalah?",
+          "opsi": ["Menteri", "Mentri", "Mentera", "Menter"],
+          "jawaban_benar": 0,
+          "pembahasan": "Bentuk baku adalah menteri."
+        },
+        "Q51": {
+          "pertanyaan": "Sinonim dari kata 'pahit' adalah?",
+          "opsi": ["Manis", "Asin", "Getir", "Asem"],
+          "jawaban_benar": 2,
+          "pembahasan": "Pahit bersinonim dengan getir."
+        },
+        "Q52": {
+          "pertanyaan": "Antonim dari kata 'tinggi hati' adalah?",
+          "opsi": ["Sombong", "Rendah hati", "Marah", "Tenang"],
+          "jawaban_benar": 1,
+          "pembahasan": "Lawan kata tinggi hati adalah rendah hati."
+        },
+        "Q53": {
+          "pertanyaan": "Kata baku dari 'kwalitas' adalah?",
+          "opsi": ["Kualitas", "Kwalitas", "Kuwalitas", "Qualitas"],
+          "jawaban_benar": 0,
+          "pembahasan": "Kata baku adalah kualitas."
+        },
+        "Q54": {
+          "pertanyaan": "Kalimat yang menggunakan majas metafora adalah?",
+          "opsi": ["Dia seperti angin.", "Dia adalah bunga desa.", "Angin bertiup pelan.", "Air itu jernih."],
+          "jawaban_benar": 1,
+          "pembahasan": "Metafora adalah perbandingan langsung tanpa kata seperti."
+        },
+        "Q55": {
+          "pertanyaan": "Makna kata 'alternatif' adalah?",
+          "opsi": ["Pilihan lain", "Larangan", "Kewajiban", "Kesalahan"],
+          "jawaban_benar": 0,
+          "pembahasan": "Alternatif berarti pilihan lain."
+        },
+        "Q56": {
+          "pertanyaan": "Sinonim dari kata 'murid' adalah?",
+          "opsi": ["Pelajar", "Guru", "Kepala sekolah", "Rekan"],
+          "jawaban_benar": 0,
+          "pembahasan": "Murid bersinonim dengan pelajar."
+        },
+        "Q57": {
+          "pertanyaan": "Antonim dari kata 'datang' adalah?",
+          "opsi": ["Pergi", "Tiba", "Masuk", "Muncul"],
+          "jawaban_benar": 0,
+          "pembahasan": "Lawan kata datang adalah pergi."
+        },
+        "Q58": {
+          "pertanyaan": "Kata baku dari 'kwalifikasi' adalah?",
+          "opsi": ["Kualifikasi", "Kwalifikasi", "Qualifikasi", "Kuakifikasi"],
+          "jawaban_benar": 0,
+          "pembahasan": "Bentuk baku adalah kualifikasi."
+        },
+        "Q59": {
+          "pertanyaan": "Kalimat yang mengandung unsur sebab-akibat adalah?",
+          "opsi": ["Dia pergi ke sekolah.", "Karena hujan, jalan menjadi licin.", "Ayo berangkat!", "Siapa namamu?"],
+          "jawaban_benar": 1,
+          "pembahasan": "Kalimat sebab-akibat ditandai kata karena."
+        },
+        "Q60": {
+          "pertanyaan": "Makna kata 'komunikatif' adalah?",
+          "opsi": ["Mudah berkomunikasi", "Tidak suka bicara", "Pendiam", "Cuek"],
+          "jawaban_benar": 0,
+          "pembahasan": "Komunikatif berarti mudah berkomunikasi."
+        }
+      }
+    }
+  }
+}

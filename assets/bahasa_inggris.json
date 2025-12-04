@@ -1,0 +1,308 @@
+{
+  "soal": {
+    "8WC1dhSxOFYHcl2WFgqN": {
+      "bahasa_inggris": {
+        "Q11": {
+          "pertanyaan": "What is the antonym of 'hot'?",
+          "opsi": ["Cold", "Warm", "Boiling", "Heat"],
+          "jawaban_benar": 0,
+          "pembahasan": "'Cold' is the opposite of hot."
+        },
+        "Q12": {
+          "pertanyaan": "What is the synonym of 'strong'?",
+          "opsi": ["Weak", "Powerful", "Soft", "Small"],
+          "jawaban_benar": 1,
+          "pembahasan": "'Powerful' means strong."
+        },
+        "Q13": {
+          "pertanyaan": "They ___ playing football now.",
+          "opsi": ["is", "are", "am", "be"],
+          "jawaban_benar": 1,
+          "pembahasan": "Plural subject uses 'are' for present continuous."
+        },
+        "Q14": {
+          "pertanyaan": "The plural of 'mouse' is...",
+          "opsi": ["mouses", "mouse", "mice", "mices"],
+          "jawaban_benar": 2,
+          "pembahasan": "Irregular plural: mouse → mice."
+        },
+        "Q15": {
+          "pertanyaan": "‘Teacher’ means...",
+          "opsi": ["Dokter", "Guru", "Petani", "Pilot"],
+          "jawaban_benar": 1,
+          "pembahasan": "'Teacher' means 'guru' in Indonesian."
+        },
+        "Q16": {
+          "pertanyaan": "He ___ a new bike yesterday.",
+          "opsi": ["buy", "bought", "buys", "buying"],
+          "jawaban_benar": 1,
+          "pembahasan": "Past tense of buy is bought."
+        },
+        "Q17": {
+          "pertanyaan": "The opposite of 'open' is...",
+          "opsi": ["Close", "Clean", "Wide", "Empty"],
+          "jawaban_benar": 0,
+          "pembahasan": "'Close' is the antonym of open."
+        },
+        "Q18": {
+          "pertanyaan": "She has ___ friends in her class.",
+          "opsi": ["much", "many", "a little", "few"],
+          "jawaban_benar": 1,
+          "pembahasan": "'Many' is used for countable nouns like friends."
+        },
+        "Q19": {
+          "pertanyaan": "My birthday is ___ April.",
+          "opsi": ["on", "in", "at", "for"],
+          "jawaban_benar": 1,
+          "pembahasan": "'In' is used for months."
+        },
+        "Q20": {
+          "pertanyaan": "What is the synonym of 'quick'?",
+          "opsi": ["Slow", "Fast", "Lazy", "Short"],
+          "jawaban_benar": 1,
+          "pembahasan": "'Fast' means quick."
+        },
+        "Q21": {
+          "pertanyaan": "John and I ___ to the library.",
+          "opsi": ["go", "goes", "going", "gone"],
+          "jawaban_benar": 0,
+          "pembahasan": "Plural subject uses 'go'."
+        },
+        "Q22": {
+          "pertanyaan": "The meaning of 'angry' is...",
+          "opsi": ["Marah", "Bahagia", "Tenang", "Kaget"],
+          "jawaban_benar": 0,
+          "pembahasan": "'Angry' means 'marah'."
+        },
+        "Q23": {
+          "pertanyaan": "The opposite of 'full' is...",
+          "opsi": ["Empty", "Big", "Small", "Hard"],
+          "jawaban_benar": 0,
+          "pembahasan": "'Empty' is the antonym of full."
+        },
+        "Q24": {
+          "pertanyaan": "She ___ speak English very well.",
+          "opsi": ["can", "cans", "could", "am"],
+          "jawaban_benar": 0,
+          "pembahasan": "Modal verbs are followed by the base verb."
+        },
+        "Q25": {
+          "pertanyaan": "The past tense of 'run' is...",
+          "opsi": ["running", "ran", "runned", "runs"],
+          "jawaban_benar": 1,
+          "pembahasan": "Run → ran (irregular verb)."
+        },
+        "Q26": {
+          "pertanyaan": "She is the ___ student in the class.",
+          "opsi": ["smart", "smarter", "smartest", "more smart"],
+          "jawaban_benar": 2,
+          "pembahasan": "Superlative form uses -est."
+        },
+        "Q27": {
+          "pertanyaan": "We ___ TV every night.",
+          "opsi": ["watch", "watches", "watching", "watched"],
+          "jawaban_benar": 0,
+          "pembahasan": "Simple present with plural subject uses 'watch'."
+        },
+        "Q28": {
+          "pertanyaan": "What is the meaning of 'library'?",
+          "opsi": ["Rumah sakit", "Perpustakaan", "Kantor", "Taman"],
+          "jawaban_benar": 1,
+          "pembahasan": "'Library' means perpustakaan."
+        },
+        "Q29": {
+          "pertanyaan": "The opposite of 'early' is...",
+          "opsi": ["Late", "Fast", "Quick", "Short"],
+          "jawaban_benar": 0,
+          "pembahasan": "'Late' is the antonym of early."
+        },
+        "Q30": {
+          "pertanyaan": "The synonym of 'begin' is...",
+          "opsi": ["Start", "Stop", "End", "Close"],
+          "jawaban_benar": 0,
+          "pembahasan": "'Begin' means start."
+        },
+        "Q31": {
+          "pertanyaan": "She ___ a letter right now.",
+          "opsi": ["write", "writes", "writing", "is writing"],
+          "jawaban_benar": 3,
+          "pembahasan": "Present continuous uses 'is writing'."
+        },
+        "Q32": {
+          "pertanyaan": "What is the plural of 'tooth'?",
+          "opsi": ["tooths", "teeth", "toothes", "tooth"],
+          "jawaban_benar": 1,
+          "pembahasan": "Irregular plural: tooth → teeth."
+        },
+        "Q33": {
+          "pertanyaan": "‘Doctor’ means...",
+          "opsi": ["Guru", "Dokter", "Petani", "Nelayan"],
+          "jawaban_benar": 1,
+          "pembahasan": "'Doctor' means dokter."
+        },
+        "Q34": {
+          "pertanyaan": "He is taller ___ his brother.",
+          "opsi": ["than", "then", "to", "with"],
+          "jawaban_benar": 0,
+          "pembahasan": "Comparisons use 'than'."
+        },
+        "Q35": {
+          "pertanyaan": "What is the antonym of 'light' (berat)?",
+          "opsi": ["Heavy", "Soft", "Long", "Short"],
+          "jawaban_benar": 0,
+          "pembahasan": "Light (ringan) → opposite = heavy."
+        },
+        "Q36": {
+          "pertanyaan": "They ___ at the park yesterday.",
+          "opsi": ["are", "is", "were", "was"],
+          "jawaban_benar": 2,
+          "pembahasan": "'They' uses 'were' in past tense."
+        },
+        "Q37": {
+          "pertanyaan": "The meaning of 'expensive' is...",
+          "opsi": ["Mahal", "Murah", "Cepat", "Keras"],
+          "jawaban_benar": 0,
+          "pembahasan": "'Expensive' means mahal."
+        },
+        "Q38": {
+          "pertanyaan": "My father ___ a car.",
+          "opsi": ["drive", "drives", "driving", "drove"],
+          "jawaban_benar": 1,
+          "pembahasan": "Simple present: he drives."
+        },
+        "Q39": {
+          "pertanyaan": "The synonym of 'big' is...",
+          "opsi": ["Large", "Small", "Tiny", "Short"],
+          "jawaban_benar": 0,
+          "pembahasan": "'Large' means big."
+        },
+        "Q40": {
+          "pertanyaan": "She reads a book ___ the evening.",
+          "opsi": ["in", "on", "at", "for"],
+          "jawaban_benar": 2,
+          "pembahasan": "Use 'at' for specific times."
+        },
+        "Q41": {
+          "pertanyaan": "The opposite of 'happy' is...",
+          "opsi": ["Glad", "Sad", "Cheerful", "Smile"],
+          "jawaban_benar": 1,
+          "pembahasan": "'Sad' is the antonym of happy."
+        },
+        "Q42": {
+          "pertanyaan": "He ___ his homework every day.",
+          "opsi": ["do", "does", "doing", "did"],
+          "jawaban_benar": 1,
+          "pembahasan": "'He' uses 'does'."
+        },
+        "Q43": {
+          "pertanyaan": "What is the meaning of 'cold'?",
+          "opsi": ["Panas", "Dingin", "Sedih", "Basah"],
+          "jawaban_benar": 1,
+          "pembahasan": "'Cold' means dingin."
+        },
+        "Q44": {
+          "pertanyaan": "The past tense of 'eat' is...",
+          "opsi": ["eated", "ate", "eaten", "eating"],
+          "jawaban_benar": 1,
+          "pembahasan": "Eat → ate."
+        },
+        "Q45": {
+          "pertanyaan": "She ___ very beautiful.",
+          "opsi": ["is", "are", "am", "be"],
+          "jawaban_benar": 0,
+          "pembahasan": "'She' uses 'is'."
+        },
+        "Q46": {
+          "pertanyaan": "The synonym of 'small' is...",
+          "opsi": ["Tiny", "Huge", "Wide", "Tall"],
+          "jawaban_benar": 0,
+          "pembahasan": "'Tiny' means small."
+        },
+        "Q47": {
+          "pertanyaan": "We ___ in Jakarta now.",
+          "opsi": ["live", "lives", "living", "lived"],
+          "jawaban_benar": 0,
+          "pembahasan": "Simple present: we live."
+        },
+        "Q48": {
+          "pertanyaan": "The opposite of 'new' is...",
+          "opsi": ["Old", "Fresh", "Modern", "Clean"],
+          "jawaban_benar": 0,
+          "pembahasan": "'Old' is the antonym of new."
+        },
+        "Q49": {
+          "pertanyaan": "What is the meaning of 'friend'?",
+          "opsi": ["Musuh", "Teman", "Guru", "Kakak"],
+          "jawaban_benar": 1,
+          "pembahasan": "'Friend' means teman."
+        },
+        "Q50": {
+          "pertanyaan": "She ___ a song beautifully.",
+          "opsi": ["sing", "sang", "sings", "singing"],
+          "jawaban_benar": 2,
+          "pembahasan": "Simple present: she sings."
+        },
+        "Q51": {
+          "pertanyaan": "We ___ to school by bus yesterday.",
+          "opsi": ["go", "goes", "went", "gone"],
+          "jawaban_benar": 2,
+          "pembahasan": "Past tense of go is went."
+        },
+        "Q52": {
+          "pertanyaan": "The synonym of 'angry' is...",
+          "opsi": ["Mad", "Calm", "Happy", "Cool"],
+          "jawaban_benar": 0,
+          "pembahasan": "'Mad' means angry."
+        },
+        "Q53": {
+          "pertanyaan": "A cat has ___ legs.",
+          "opsi": ["two", "four", "six", "eight"],
+          "jawaban_benar": 1,
+          "pembahasan": "Cats have four legs."
+        },
+        "Q54": {
+          "pertanyaan": "The opposite of 'buy' is...",
+          "opsi": ["Sell", "Give", "Bring", "Send"],
+          "jawaban_benar": 0,
+          "pembahasan": "'Sell' is the antonym of buy."
+        },
+        "Q55": {
+          "pertanyaan": "She ___ breakfast this morning.",
+          "opsi": ["eat", "ate", "eating", "eaten"],
+          "jawaban_benar": 1,
+          "pembahasan": "Past tense of eat is ate."
+        },
+        "Q56": {
+          "pertanyaan": "What is the meaning of 'clean'?",
+          "opsi": ["Kotor", "Bersih", "Panas", "Gelap"],
+          "jawaban_benar": 1,
+          "pembahasan": "'Clean' means bersih."
+        },
+        "Q57": {
+          "pertanyaan": "He ___ his bike every weekend.",
+          "opsi": ["ride", "rides", "riding", "rode"],
+          "jawaban_benar": 1,
+          "pembahasan": "'He' uses 'rides'."
+        },
+        "Q58": {
+          "pertanyaan": "The opposite of 'soft' is...",
+          "opsi": ["Hard", "Cold", "Hot", "Short"],
+          "jawaban_benar": 0,
+          "pembahasan": "'Hard' is the antonym of soft."
+        },
+        "Q59": {
+          "pertanyaan": "The synonym of 'happy' is...",
+          "opsi": ["Sad", "Joyful", "Angry", "Afraid"],
+          "jawaban_benar": 1,
+          "pembahasan": "'Joyful' means happy."
+        },
+        "Q60": {
+          "pertanyaan": "They ___ at home right now.",
+          "opsi": ["is", "are", "am", "was"],
+          "jawaban_benar": 1,
+          "pembahasan": "Plural subject uses 'are'."
+        }
+      }
+    }
+  }
+}

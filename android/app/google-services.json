@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "903344562300",
+    "project_id": "drill-soal-179b6",
+    "storage_bucket": "drill-soal-179b6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:903344562300:android:33eb4e8a21722e9b3fa9f9",
+        "android_client_info": {
+          "package_name": "com.example.drill_soal_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA95ZQGXgvwp_ox5laBkCMwtRZl09Aeow8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
