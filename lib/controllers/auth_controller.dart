@@ -71,7 +71,7 @@ class AuthController extends GetxController {
         return;
       }
 
-      // buat akun
+      // 1️⃣ Buat akun auth
       UserCredential userCredential =
       await auth.createUserWithEmailAndPassword(
         email: email,
@@ -80,16 +80,29 @@ class AuthController extends GetxController {
 
       String uid = userCredential.user!.uid;
 
-      // simpan profile user
+      // 2️⃣ Buat dokumen user lengkap
       await firestore.collection("users").doc(uid).set({
         "uid": uid,
         "email": email,
         "username": username,
+
+        // avatar default dari asset
+        "profilePic": "assets/profile/avatar1.jpeg",
+
+        // sistem poin & exp
         "poin": 0,
+        "level": 1,
+        "exp": 0,
+        "nextLevelExp": 100,
+
+        // progress ringkas
+        "materiSelesai": 0,
+        "soalDikerjakan": 0,
+
         "created_at": FieldValue.serverTimestamp(),
       });
 
-      // 🔥 buat subcollection riwayatDrill otomatis
+      // 3️⃣ Buat subcollection riwayat (opsional tapi bagus)
       await firestore
           .collection("users")
           .doc(uid)
@@ -105,6 +118,8 @@ class AuthController extends GetxController {
       _snack("Error", e.toString());
     }
   }
+
+
 
 
   Future<DocumentSnapshot> getUserProfile() async {

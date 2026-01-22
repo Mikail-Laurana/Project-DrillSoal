@@ -1,0 +1,53 @@
+{"materi":
+{
+  "materi_indo_001": {
+    "mapelId": "indo",
+    "judul": "Teks Eksplanasi",
+    "deskripsi": "Pengertian, struktur, dan contoh teks eksplanasi",
+    "kontenType": "video",
+    "kontenUrl": "https://www.youtube.com/watch?v=xxxxxxx",
+    "expReward": 50,
+    "urutan": 1,
+    "aktif": true,
+    "created_at": "SERVER_TIMESTAMP"
+  },
+
+  "materi_indo_002": {
+    "mapelId": "indo",
+    "judul": "Teks Prosedur",
+    "deskripsi": "Tujuan, ciri-ciri, dan contoh teks prosedur",
+    "kontenType": "video",
+    "kontenUrl": "https://www.youtube.com/watch?v=yyyyyyy",
+    "expReward": 50,
+    "urutan": 2,
+    "aktif": true,
+    "created_at": "SERVER_TIMESTAMP"
+  },
+
+  "materi_inggris_001": {
+    "mapelId": "inggris",
+    "judul": "Simple Present Tense",
+    "deskripsi": "Penggunaan dan contoh Simple Present Tense",
+    "kontenType": "video",
+    "kontenUrl": "https://www.youtube.com/watch?v=zzzzzzz",
+    "expReward": 40,
+    "urutan": 1,
+    "aktif": true,
+    "created_at": "SERVER_TIMESTAMP"
+  },
+
+  "materi_mtk_001": {
+    "mapelId": "matematika",
+    "judul": "Operasi Hitung Bilangan Bulat",
+    "deskripsi": "Penjumlahan, pengurangan, perkalian, dan pembagian",
+    "kontenType": "video",
+    "kontenUrl": "https://www.youtube.com/watch?v=aaaaaaa",
+    "expReward": 60,
+    "urutan": 1,
+    "aktif": true,
+    "created_at": "SERVER_TIMESTAMP"
+  }
+}
+}
+
+

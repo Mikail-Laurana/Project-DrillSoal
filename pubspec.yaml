@@ -40,6 +40,8 @@ dependencies:
   intl: ^0.19.0
   get: ^4.6.6
   url_launcher: ^6.3.0
+  firebase_storage: ^13.0.4
+  image_picker: ^1.1.0
 
 dev_dependencies:
   flutter_test:
@@ -68,6 +70,9 @@ flutter:
     - assets/bahasa_indonesia.json
     - assets/bahasa_inggris.json
     - assets/matematika.json
+    - assets/materi.json
+    - assets/banksoal.json
+    - assets/profile/
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

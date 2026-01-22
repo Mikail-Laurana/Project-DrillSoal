@@ -1,0 +1,176 @@
+{
+  "matematika": {
+    "soal": {
+      "1": {
+        "pertanyaan": "2 + 3 = ?",
+        "pilihan": ["3", "4", "5", "6"],
+        "jawaban": "5"
+      },
+      "2": {
+        "pertanyaan": "5 x 4 = ?",
+        "pilihan": ["10", "15", "20", "25"],
+        "jawaban": "20"
+      },
+      "3": {
+        "pertanyaan": "12 : 3 = ?",
+        "pilihan": ["2", "3", "4", "6"],
+        "jawaban": "4"
+      },
+      "4": {
+        "pertanyaan": "7 + 8 = ?",
+        "pilihan": ["13", "14", "15", "16"],
+        "jawaban": "15"
+      },
+      "5": {
+        "pertanyaan": "9 x 6 = ?",
+        "pilihan": ["45", "54", "56", "60"],
+        "jawaban": "54"
+      },
+      "6": {
+        "pertanyaan": "15 - 7 = ?",
+        "pilihan": ["6", "7", "8", "9"],
+        "jawaban": "8"
+      },
+      "7": {
+        "pertanyaan": "10 x 10 = ?",
+        "pilihan": ["10", "50", "100", "1000"],
+        "jawaban": "100"
+      },
+      "8": {
+        "pertanyaan": "20 : 5 = ?",
+        "pilihan": ["2", "3", "4", "5"],
+        "jawaban": "4"
+      },
+      "9": {
+        "pertanyaan": "6 + 9 = ?",
+        "pilihan": ["13", "14", "15", "16"],
+        "jawaban": "15"
+      },
+      "10": {
+        "pertanyaan": "18 - 11 = ?",
+        "pilihan": ["6", "7", "8", "9"],
+        "jawaban": "7"
+      }
+    }
+  },
+
+  "bahasa_inggris": {
+    "soal": {
+      "1": {
+        "pertanyaan": "What is the meaning of the word 'apple'?",
+        "pilihan": ["Apel", "Jeruk", "Mangga", "Pisang"],
+        "jawaban": "Apel"
+      },
+      "2": {
+        "pertanyaan": "Choose the correct greeting.",
+        "pilihan": ["Goodbye", "Thank you", "Hello", "Sorry"],
+        "jawaban": "Hello"
+      },
+      "3": {
+        "pertanyaan": "I ___ to school every day.",
+        "pilihan": ["go", "goes", "going", "gone"],
+        "jawaban": "go"
+      },
+      "4": {
+        "pertanyaan": "She ___ a book now.",
+        "pilihan": ["read", "reads", "is reading", "reading"],
+        "jawaban": "is reading"
+      },
+      "5": {
+        "pertanyaan": "What is the opposite of 'hot'?",
+        "pilihan": ["Warm", "Cool", "Cold", "Fire"],
+        "jawaban": "Cold"
+      },
+      "6": {
+        "pertanyaan": "Which one is a verb?",
+        "pilihan": ["Table", "Run", "Blue", "Happy"],
+        "jawaban": "Run"
+      },
+      "7": {
+        "pertanyaan": "He ___ football yesterday.",
+        "pilihan": ["play", "plays", "played", "playing"],
+        "jawaban": "played"
+      },
+      "8": {
+        "pertanyaan": "What is the plural form of 'child'?",
+        "pilihan": ["childs", "children", "childes", "child"],
+        "jawaban": "children"
+      },
+      "9": {
+        "pertanyaan": "She is ___ than her sister.",
+        "pilihan": ["tall", "taller", "tallest", "more tall"],
+        "jawaban": "taller"
+      },
+      "10": {
+        "pertanyaan": "Which sentence is correct?",
+        "pilihan": [
+          "She don't like milk.",
+          "She doesn't like milk.",
+          "She not like milk.",
+          "She didn't likes milk."
+        ],
+        "jawaban": "She doesn't like milk."
+      }
+    }
+  },
+
+  "bahasa_indonesia": {
+    "soal": {
+      "1": {
+        "pertanyaan": "Antonim dari kata 'besar' adalah?",
+        "pilihan": ["tinggi", "kecil", "panjang", "luas"],
+        "jawaban": "kecil"
+      },
+      "2": {
+        "pertanyaan": "Sinonim dari kata 'indah' adalah?",
+        "pilihan": ["jelek", "cantik", "buruk", "rusak"],
+        "jawaban": "cantik"
+      },
+      "3": {
+        "pertanyaan": "Kalimat yang menggunakan tanda tanya adalah?",
+        "pilihan": [
+          "Saya pergi ke sekolah.",
+          "Dia sedang makan.",
+          "Kapan kamu datang?",
+          "Hari ini cerah."
+        ],
+        "jawaban": "Kapan kamu datang?"
+      },
+      "4": {
+        "pertanyaan": "Kata baku dari 'praktek' adalah?",
+        "pilihan": ["praktek", "praktik", "praktis", "praktikum"],
+        "jawaban": "praktik"
+      },
+      "5": {
+        "pertanyaan": "Lawan kata 'rajin' adalah?",
+        "pilihan": ["pandai", "cerdas", "malas", "aktif"],
+        "jawaban": "malas"
+      },
+      "6": {
+        "pertanyaan": "Kalimat perintah biasanya diakhiri dengan tanda?",
+        "pilihan": [".", "?", "!", ","],
+        "jawaban": "!"
+      },
+      "7": {
+        "pertanyaan": "Sinonim kata 'marah' adalah?",
+        "pilihan": ["senang", "emosi", "tenang", "ramah"],
+        "jawaban": "emosi"
+      },
+      "8": {
+        "pertanyaan": "Kalimat utama biasanya terletak di?",
+        "pilihan": ["awal paragraf", "akhir paragraf", "tengah paragraf", "semua benar"],
+        "jawaban": "semua benar"
+      },
+      "9": {
+        "pertanyaan": "Kata hubung adalah?",
+        "pilihan": ["dan", "rumah", "buku", "meja"],
+        "jawaban": "dan"
+      },
+      "10": {
+        "pertanyaan": "Teks yang berisi langkah-langkah disebut?",
+        "pilihan": ["narasi", "deskripsi", "prosedur", "puisi"],
+        "jawaban": "prosedur"
+      }
+    }
+  }
+}
