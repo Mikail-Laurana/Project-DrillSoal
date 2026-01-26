@@ -1,27 +1,50 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
-
 import 'materi_detail_page.dart';
 
 class MateriPage extends StatelessWidget {
-  const MateriPage({super.key});
+  final String mapelId;
+  final String mapelNama;
+
+  const MateriPage({
+    super.key,
+    required this.mapelId,
+    required this.mapelNama,
+  });
 
   @override
   Widget build(BuildContext context) {
+    print("MASUK MATERI PAGE: $mapelId"); // ✅ DEBUG
+
     return Scaffold(
-      appBar: AppBar(title: const Text("Materi Pembelajaran")),
+      appBar: AppBar(title: Text("Materi $mapelNama")),
       body: StreamBuilder<QuerySnapshot>(
         stream: FirebaseFirestore.instance
             .collection("materi")
             .where("aktif", isEqualTo: true)
+            .where("mapelId", isEqualTo: mapelId)
             .orderBy("urutan")
             .snapshots(),
         builder: (context, snapshot) {
-          if (!snapshot.hasData) {
+
+          // ✅ HANDLE ERROR
+          if (snapshot.hasError) {
+            return Center(
+              child: Text("Error: ${snapshot.error}"),
+            );
+          }
+
+          if (snapshot.connectionState == ConnectionState.waiting) {
             return const Center(child: CircularProgressIndicator());
           }
 
           final materiList = snapshot.data!.docs;
+
+          if (materiList.isEmpty) {
+            return const Center(
+              child: Text("Belum ada materi untuk mapel ini"),
+            );
+          }
 
           return ListView.builder(
             itemCount: materiList.length,

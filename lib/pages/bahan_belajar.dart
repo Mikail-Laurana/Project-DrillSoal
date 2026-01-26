@@ -1,4 +1,6 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:drill_soal_app/Bahan_Pembelajaran/mapel_materi.dart';
+import 'package:drill_soal_app/Bahan_Pembelajaran/progress_page.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 
@@ -143,7 +145,7 @@ class _PembelajaranPageState extends State<PembelajaranPage> {
                   onTap: () {
                     Navigator.push(
                       context,
-                      MaterialPageRoute(builder: (_) => const MateriPage()),
+                      MaterialPageRoute(builder: (_) => const MapelMateri()),
                     );
                   },
                 ),
@@ -165,7 +167,7 @@ class _PembelajaranPageState extends State<PembelajaranPage> {
                   onTap: () {
                     Navigator.push(
                       context,
-                      MaterialPageRoute(builder: (_) => const MateriPage()),
+                      MaterialPageRoute(builder: (_) => const ProgressPage()),
                     );
                   },
                 ),
